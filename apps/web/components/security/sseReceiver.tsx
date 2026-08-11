@@ -97,12 +97,12 @@ export function SSEComponent() {
   return (
     <div className="relative">
       <div className="pointer-events-none absolute inset-0">
-        <div className="absolute -top-32 left-1/2 h-[30rem] w-[30rem] -translate-x-1/2 rounded-full bg-primary/10 blur-3xl" />
+        <div className="absolute -top-32 left-1/2 h-120 w-120 -translate-x-1/2 rounded-full bg-primary/10 blur-3xl" />
         <div className="absolute top-1/4 -left-24 h-80 w-80 rounded-full bg-secondary/10 blur-3xl" />
         <div className="absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-primary/5 blur-3xl" />
       </div>
 
-      <div className="relative overflow-hidden rounded-xl border border-border bg-card font-mono text-sm shadow-2xl shadow-black/40">
+      <div className="relative overflow-x-hidden rounded-xl border border-border bg-card font-mono text-sm shadow-2xl shadow-black/40">
         <div className="flex items-center gap-2 border-b border-border bg-muted/50 px-4 py-3">
           <span className="size-3 rounded-full bg-destructive/70" />
           <span className="size-3 rounded-full bg-yellow-500/70" />
@@ -127,7 +127,7 @@ export function SSEComponent() {
           </span>
         </div>
 
-        <div ref={logRef} className="max-h-96 space-y-2 overflow-y-auto p-5">
+        <div ref={logRef} className="space-y-2 overflow-y-auto p-5">
           {logs.length === 0 ? (
             <div className="flex gap-2.5 text-muted-foreground">
               <span className="shrink-0 text-foreground">$</span>

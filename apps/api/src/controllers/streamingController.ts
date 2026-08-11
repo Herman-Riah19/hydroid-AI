@@ -41,7 +41,6 @@ export class StreamingController {
 
       this.logger.info(`Push chunk: ${payload.message}`);
 
-      // On pousse le JSON suivi d'un saut de ligne (\n)
       stream.push(`${JSON.stringify(payload)}\n`);
 
       if (progress === 100) {

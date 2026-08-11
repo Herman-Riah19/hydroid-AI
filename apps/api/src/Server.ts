@@ -49,12 +49,9 @@ export class Server {
 
   $beforeRoutesInit(): void {
     this.app
-      // 1. Configuration CORS explicite pour votre Next.js (port 3000 ou 3001)
       .use(
         cors({
-          // Autorise localhost ET toutes les adresses IP locales en dev
           origin: (origin, callback) => {
-            // Permet les requêtes sans origine (comme Postman) ou n'importe quel port local/IP
             if (!origin || origin.includes("localhost") || origin.includes("10.23.0.216") || origin.includes("127.0.0.1")) {
               callback(null, true);
             } else {
@@ -68,7 +65,7 @@ export class Server {
       .use(compress({
         filter: (req, res) => {
           if (req.headers.accept === "text/event-stream") {
-            return false; // Ne pas compresser si c'est du SSE
+            return false;
           }
           return compress.filter(req, res);
         }
