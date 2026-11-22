@@ -34,7 +34,7 @@ export function ScanInput({
               type="url"
               value={url}
               onChange={(e) => onUrlChange(e.target.value)}
-              placeholder="hydroid scan --target https://exemple.com"
+              placeholder="https://exemple.com"
               className="h-11 w-full border-0 bg-transparent font-mono text-sm text-foreground outline-none placeholder:font-sans placeholder:text-muted-foreground/50"
               disabled={scanning}
               onKeyDown={(e) => e.key === "Enter" && onScan()}

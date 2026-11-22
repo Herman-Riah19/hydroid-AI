@@ -1,4 +1,4 @@
-import { Required, MaxLength, Min, Max } from "@tsed/schema";
+import { Required,MinLength, MaxLength, Min, Max } from "@tsed/schema";
 
 export class CreateAIModelDto {
   @Required()

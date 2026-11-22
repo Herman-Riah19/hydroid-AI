@@ -1,10 +1,8 @@
 import { SQLInjectionScanner } from "@hydroid/scanner-sqli";
-import { HttpClient, computeSummary } from "@hydroid/security-core";
+import { computeSummary } from "@hydroid/security-core";
 import type {
   ScanTarget,
   ScanResult,
-  Vulnerability,
-  ScannerConfig,
 } from "@hydroid/security-core";
 
 import { Logger } from "@tsed/logger";

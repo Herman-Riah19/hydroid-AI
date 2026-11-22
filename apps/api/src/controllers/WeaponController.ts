@@ -20,7 +20,7 @@ import { Docs } from "@tsed/swagger";
 @Docs("api-docs")
 export class WeaponController {
   @Inject()
-  private weaponService: WeaponService;
+  private weaponService!: WeaponService;
 
   @Post("/")
   @Title("Create Weapon")
